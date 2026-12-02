@@ -9,10 +9,10 @@
 Summary:	A Simple and Fast Image Viewer for X
 Name:     	gpicview
 Version:	0.3.1
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		Graphics
-Url:		https://www.lxde.org/
+Url:		https://github.com/lxde/gpicview
 #Source0: 	http://sourceforge.net/project/lxde/%name-%version.tar.xz
 Source0:	https://github.com/lxde/gpicview/archive/%{?snapshot:%{commit}}%{!?snapshot:%{version}}/%{name}-%{?snapshot:%{commit}}%{!?snapshot:%{version}}.tar.gz
 
